@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxpack"
+version = "1.0.0"
+description = "Smart context packing for AI coding agents — selects minimal relevant files from any codebase"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "JSLEEKR", email = "93jslee@gmail.com"}]
+keywords = ["ai", "context", "coding-agent", "llm", "developer-tools"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+clipboard = ["pyperclip>=1.8"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+ctxpack = "ctxpack.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["ctxpack*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

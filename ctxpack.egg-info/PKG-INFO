@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: ctxpack
+Version: 1.0.0
+Summary: Smart context packing for AI coding agents — selects minimal relevant files from any codebase
+Author-email: JSLEEKR <93jslee@gmail.com>
+License: MIT
+Keywords: ai,context,coding-agent,llm,developer-tools
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Software Development :: Libraries
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: click>=8.0
+Provides-Extra: clipboard
+Requires-Dist: pyperclip>=1.8; extra == "clipboard"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0; extra == "dev"

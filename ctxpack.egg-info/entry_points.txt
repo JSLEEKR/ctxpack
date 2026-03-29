@@ -1,0 +1,2 @@
+[console_scripts]
+ctxpack = ctxpack.cli:cli
